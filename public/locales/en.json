@@ -1,0 +1,19 @@
+{
+    "title": "Notes",
+    "allNotes": "All notes",
+    "noNotes": "No notes",
+    "edit": "Edit",
+    "del": "Delete",
+    "list": "List",
+    "grid":"Table",
+    "addNote": "Add note",
+    "changeNote": "Change note",
+    "add": "Add",
+    "change": "Change",
+    "search": "Search",
+    "noteWasDel": "Note was deleted",
+    "noteWasEdit": "Note was changed",
+    "noteWasAdded": "Note was added",
+    "error": "Shortage of symbols, at least 3 symbols are required",
+    "cancel": "Cancel"
+}

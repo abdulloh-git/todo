@@ -1,0 +1,77 @@
+.modal {
+  position: fixed;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  background: #00000059;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  &__block {
+    padding: 24px;
+    background: #fffbfe;
+    border-radius: 28px;
+    max-width: 312px;
+    width: 100%;
+    &-title {
+      font-weight: 400;
+      font-size: 24px;
+      line-height: 32px;
+      margin-bottom: 16px;
+      color: $black;
+    }
+    &-friends {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      margin-bottom: 24px;
+      & label {
+        position: relative;
+        input {
+          background: #e7e0ec;
+          padding: 23px 16px 10px;
+          width: 100%;
+          border-radius: 4px 4px 0 0;
+          border-bottom: 1px solid $text;
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 24px;
+          &:focus ~ span {
+            transform: translateY(-38px) scale(1.2);
+            color: $purple;
+          }
+          &::placeholder {
+            transition: 0.3s linear;
+          }
+          &:focus::placeholder {
+            color: transparent;
+          }
+        }
+        span {
+          position: absolute;
+          top: 23px;
+          left: 16px;
+          font-weight: 400;
+          font-size: 12px;
+          line-height: 16px;
+          color: transparent;
+          transition: 0.3s linear;
+        }
+      }
+    }
+    &-btns {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 8px;
+      &-btn {
+        padding: 10px 12px;
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 20px;
+        text-transform: uppercase;
+      }
+    }
+  }
+}
